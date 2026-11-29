@@ -4,6 +4,34 @@
   "ok": true,
   "items": [
     {
+      "title": "Rio Dondokambey Pimpin GAMKI 2026-2029, Usung Semangat Melangkah Bersama dan Persaudaraan",
+      "link": "https://nasional.tempo.co/read/2124615/rio-dondokambey-pimpin-gamki-2026-2029-usung-semangat-melangkah-bersama-dan-persaudaraan",
+      "summary": "Rio Dondokambey terpilih sebagai Ketua Umum DPP GAMKI 2026-2029 dengan semangat persaudaraan, penguatan kaderisasi, dan pelayanan nyata.",
+      "published": "",
+      "media": "Tempo news",
+      "content": "",
+      "fetched_ok": false,
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Isi berita fokus pada pilihan Rio Dondokambey sebagai Ketua Umum DPP GAMKI, tanpa menekankan pada aspek positif atau negatif yang lebih jelas."
+    },
+    {
+      "title": "Sambut Nataru 2026/2027, Pelindo Siapkan 67 Terminal untuk Layani 2,2 Juta Penumpang",
+      "link": "https://nasional.tempo.co/read/2124616/sambut-nataru-20262027-pelindo-siapkan-67-terminal-untuk-layani-22-juta-penumpang",
+      "summary": "Pelindo siapkan 67 terminal penumpang menghadapi Nataru 2026/2027 dengan proyeksi 2,2 juta penumpang serta peningkatan fasilitas layanan.",
+      "published": "",
+      "media": "Tempo news",
+      "content": "",
+      "fetched_ok": false,
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Berita ini menekankan proyeksi penumpang yang signifikan dan fasilitas yang akan diperbarui, yang dapat dianggap positif oleh masyarakat."
+    },
+    {
       "title": "Grup Barito Pacific Perkuat Diversifikasi dan Integrasi Aset, Dorong Hilirisasi Nasional",
       "link": "https://nasional.tempo.co/read/2124483/grup-barito-pacific-perkuat-diversifikasi-dan-integrasi-aset-dorong-hilirisasi-nasional",
       "summary": "Grup Barito Pacific memperkuat diversifikasi bisnis dan integrasi aset strategis untuk meningkatkan kinerja keuangan, mendukung hilirisasi industri nasional, serta menciptakan ribuan lapangan kerja.",
@@ -674,34 +702,6 @@
       "risk_score": 50,
       "risk_label": "Sedang",
       "reason": "AI: Program Padat Karya Kota Bogor melibatkan warga untuk membantu pemeliharaan fasilitas publik dan memberikan penghasilan tambahan, yang merupakan upaya positif untuk meningkatkan ekonomi masyarakat."
-    },
-    {
-      "title": "DPRD Kota Bogor Fasilitasi Solusi Relokasi Pedagang Tanaman Hias Jalan Semeru",
-      "link": "https://nasional.tempo.co/read/2119546/dprd-kota-bogor-fasilitasi-solusi-relokasi-pedagang-tanaman-hias-jalan-semeru",
-      "summary": "Wakil Ketua DPRD Kota Bogor Zenal Abidin akan memfasilitasi pertemuan untuk mencari solusi bagi 15 pedagang tanaman hias Jalan Semeru yang diminta mengosongkan lapak hingga akhir Agustus 2026.",
-      "published": "",
-      "media": "Tempo news",
-      "content": "",
-      "fetched_ok": false,
-      "sentiment_score": 0.5,
-      "sentiment_label": "Netral",
-      "risk_score": 50,
-      "risk_label": "Sedang",
-      "reason": "AI: berita mengandung informasi positif tentang solusi yang akan diberikan kepada pedagang tanaman hias, namun tidak mencakup detail atau perspektif negatif yang mungkin diperlukan untuk menilai tingkat risiko berita tersebut."
-    },
-    {
-      "title": "DPRD Kota Bogor Ingatkan Rumah Sakit untuk Tidak Menolak Pasien Gawat Darurat",
-      "link": "https://nasional.tempo.co/read/2119545/dprd-kota-bogor-ingatkan-rumah-sakit-untuk-tidak-menolak-pasien-gawat-darurat",
-      "summary": "Komisi IV DPRD Kota Bogor mengingatkan rumah sakit tidak menolak pasien gawat darurat dan memastikan prosedur rujukan berjalan sesuai ketentuan.",
-      "published": "",
-      "media": "Tempo news",
-      "content": "",
-      "fetched_ok": false,
-      "sentiment_score": 0.5,
-      "sentiment_label": "Netral",
-      "risk_score": 85,
-      "risk_label": "Tinggi",
-      "reason": "AI: Komisi IV DPRD Kota Bogor mengingatkan rumah sakit untuk menangani pasien gawat darurat dengan prosedur yang sesuai, namun tidak ada alasan yang jelas untuk menilai tingkat risiko berdasarkan informasi yang diberikan."
     }
   ],
   "ok_count": 0
