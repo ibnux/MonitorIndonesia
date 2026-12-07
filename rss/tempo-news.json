@@ -11,11 +11,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Pelindo One Customer 2026 menekankan integrasi layanan dan pertumbuhan bisnis, yang merupakan isu positif dalam konteks industri kapal laut dan perikanan, namun tingkat risiko tinggi dikarenakan potensi konflik atau persaingan antar pihak dalam pelaksanaan program."
     },
     {
       "title": "Pemkot Bogor dan Forkopimda Deklarasikan Komitmen Bersama Jaga Kondusivitas Kota",
@@ -25,11 +25,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positif",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 1 positif, 0 negatif, 0 kata berisiko."
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Deklarasi bersama untuk menjaga keamanan, kerukunan, dan persatuan di Kota Bogor dianggap netral dan tidak memiliki tingkat risiko yang tinggi atau rendah."
     },
     {
       "title": "Dedie-Jenal Dorong Kolaborasi Bapenda dan Aparatur Wilayah untuk Optimalkan PAD Kota Bogor 2027",
@@ -39,11 +39,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Isi berita fokus pada rencana strategis dan kebijakan yang diambil oleh pemerintah, tanpa menekankan pada aspek negatif atau positif yang jelas."
     },
     {
       "title": "Banda Aceh Pertahankan Peringkat Pertama Keterbukaan Informasi Publik",
@@ -53,11 +53,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Banda Aceh kembali menduduki posisi pertama dalam kriteria Keterbukaan Informasi Publik, menunjukkan konsistensi dalam implementasi dan peningkatan dalam hal ini. Tidak ada alasan yang jelas untuk menilai ini sebagai positif atau negatif. Sementara itu, tingkat 99,7 menunjukkan tingkat konsistensi yang tinggi, namun tidak ada peningkatan yang signifikan dalam hal ini. Oleh karena itu, tingkat riskan ini sedang karena tingkat konsistensi yang tinggi dan tingkat peningkatan yang tidak signifikan."
     },
     {
       "title": "Kota Malang Perkuat Aksi Proklim Berbasis Masyarakat",
@@ -67,11 +67,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Pemkot Malang melibatkan warga dalam program yang berbasis masyarakat, yang merupakan langkah positif dalam menghadapi perubahan iklim."
     },
     {
       "title": "Naik Motor Keliling Pekanbaru, SF Hariyanto dan Agung Gelar Rapat Lapangan Infrastruktur",
@@ -81,11 +81,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.333,
-      "sentiment_label": "Positif",
-      "risk_score": 14,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 2 positif, 1 negatif, 1 kata berisiko."
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Rencana pembangunan infrastruktur di Pekanbaru yang sedang dilakukan oleh SF Hariyanto dan Agung Nugroho mengandung potensi risiko karena dapat mengakibatkan kerusakan lingkungan dan gangguan keamanan."
     },
     {
       "title": "Surabaya Raih Dua Penghargaan TPID Jatim 2026,",
@@ -95,11 +95,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negatif",
-      "risk_score": 8,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 1 negatif, 0 kata berisiko."
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: berita tentang sukses dalam pelaksanaan program, tidak memiliki aspek negatif yang jelas."
     },
     {
       "title": "Rio Dondokambey Pimpin GAMKI 2026-2029, Usung Semangat Melangkah Bersama dan Persaudaraan",
@@ -109,11 +109,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Isi berita fokus pada pilihan Rio Dondokambey sebagai Ketua Umum DPP GAMKI, tanpa menekankan pada aspek positif atau negatif yang lebih jelas."
     },
     {
       "title": "Sambut Nataru 2026/2027, Pelindo Siapkan 67 Terminal untuk Layani 2,2 Juta Penumpang",
@@ -123,11 +123,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Berita ini menekankan proyeksi penumpang yang signifikan dan fasilitas yang akan diperbarui, yang dapat dianggap positif oleh masyarakat."
     },
     {
       "title": "Grup Barito Pacific Perkuat Diversifikasi dan Integrasi Aset, Dorong Hilirisasi Nasional",
@@ -137,11 +137,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Grup Barito Pacific memperkuat diversifikasi dan integrasi aset strategis untuk meningkatkan kinerja keuangan dan mendukung hilirisasi industri nasional, yang merupakan isu penting dalam industri dan ekonomi nasional."
     },
     {
       "title": "Tim Environmental Freeport Temukan Spesies Kepiting Baru di Papua",
@@ -151,11 +151,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Berita ini menekankan penemuan spesies baru, yang merupakan kejutan dan menarik untuk peneliti dan penggemar ilmu pengetahuan, namun tidak menunjukkan tingkat kejutan yang tinggi atau tingkat risiko yang tinggi."
     },
     {
       "title": "Sultra Raih Tiga Penghargaan di Ajang Apresiasi Pemerintah Daerah Berprestasi 2026",
@@ -165,11 +165,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Isi berita fokus pada keberhasilan daerah dalam mendapatkan penghargaan, yang merupakan kabar positif dan tidak menimbulkan risiko."
     },
     {
       "title": "Bea Cukai Gelar Pemusnahan Barang Ilegal Senilai Rp3,46 Miliar di Sulawesi Utara",
@@ -179,11 +179,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Bea Cukai melindungi masyarakat dan penerimaan negara RI dengan menggelar pemusnahan barang ilegal senilai Rp3,46 miliar di Sulawesi Utara."
     },
     {
       "title": "Bea Cukai Belawan Amankan 50 Ribu Batang Rokok Ilegal di Terminal Bandar Deli",
@@ -193,11 +193,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Berita ini menekankan isu keamanan dan potensi kerugian negara, yang merupakan isu netral dan tidak memiliki tingkat risiko yang tinggi."
     },
     {
       "title": "Agung Nugroho Raih Penghargaan REI 2026",
@@ -207,11 +207,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Penghargaan REI Award 2026 adalah prestasi resmi yang dilakukan oleh Agung Nugroho dalam bidang pembangunan infrastruktur dan perizinan, yang merupakan isu positif dalam konteks ini."
     },
     {
       "title": "Pemkot Bandung Targetkan Pendapatan Daerah Rp7,46 Triliun pada 2027",
@@ -221,11 +221,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Pemkot Bandung menargetkan pendapatan daerah yang besar, yang dapat menarik perhatian publik dan mungkin menghasilkan perdebatan, tetapi tidak ada alasan yang jelas untuk mengekspresikan sentimen negatif atau positif."
     },
     {
       "title": "Pemprov Jateng Luncurkan 426 Agenda Wisata 2027, Dorong Pertumbuhan Ekonomi Daerah",
@@ -235,11 +235,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Pemerintah meluncurkan agenda wisata untuk meningkatkan pariwisata dan pertumbuhan ekonomi daerah, yang merupakan kebijakan positif yang dapat diterima oleh masyarakat."
     },
     {
       "title": "PMLI Raih Sertifikat Pelatihan Pandu Laut Dalam dari Kemenhub",
@@ -249,11 +249,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: PMLI menerima sertifikat penting dalam bidang maritim, menunjukkan keberhasilan dalam pelatihan dan peningkatan kualitas SDM maritim."
     },
     {
       "title": "DLH Kota Malang Perkuat Pengawasan Sungai dan Air Limbah Domestik",
@@ -263,11 +263,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Berita mengandung informasi positif tentang upaya pengawasan lingkungan yang dilakukan oleh DLH Kota Malang, namun tingkat risiko tinggi karena informasi tentang pencemaran lingkungan yang mungkin terjadi."
     },
     {
       "title": "Dorong Kesetaraan Gender dalam Pembangunan, Pemkot Bandung Ajukan Raperda Baru ke DPRD",
@@ -277,11 +277,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Pemkot Bandung mengajukan Raperda untuk mengatasi kesenjangan gender dalam pembangunan, yang merupakan isu penting dalam masyarakat."
     },
     {
       "title": "Sambut 500 Tahun Jakarta, Bank Jakarta Ajak 50.000 Pelari Jadi Bagian dari Sejarah",
@@ -291,11 +291,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Isi berita fokus pada acara olahraga yang menggambarkan keberhasilan dan pertumbuhan, yang sering dianggap positif oleh masyarakat."
     },
     {
       "title": "DPRD Kota Bandung Dorong Optimalisasi Barang Milik Daerah untuk Tingkatkan PAD",
@@ -305,11 +305,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: DPRD Kota Bandung menekankan pentingnya optimalisasi barang milik daerah untuk meningkatkan PAD, yang merupakan isu yang serius dan mempengaruhi keuangan daerah."
     },
     {
       "title": "Ketua DPRD Kota Bandung Dorong Pemkot Tanggap Atasi Keluhan Warga",
@@ -319,11 +319,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Ketua DPRD Kota Bandung meminta tindakan cepat atas keluhan warga, yang merupakan tindakan netral dan tidak berdampak langsung positif atau negatif."
     },
     {
       "title": "Paripurna HJKB ke-216, Wali Kota Bandung Bakal Gunakan Bandros Menuju Gedung DPRD",
@@ -333,11 +333,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Wali Kota Bandung menggunakan moda transportasi yang unik untuk mengikuti sidang paripurna, menunjukkan kecintaannya terhadap paripurna dan kepedulian terhadap kesehatan publik."
     },
     {
       "title": "KKP Dorong Ekosistem Laut Jadi Bagian Utama Solusi Perubahan Iklim Global di COP31",
@@ -347,11 +347,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Isi berita fokus pada upaya KKP untuk meningkatkan peran ekosistem laut dalam agenda iklim global, yang tampak positif namun berpotensi menghadapi tantangan dalam implementasi dan dukungan internasional."
     },
     {
       "title": "Gubernur Ahmad Luthfi Ikuti Borobudur Marathon 2026",
@@ -361,11 +361,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Gubernur Ahmad Luthfi ikut dalam acara olahraga yang juga memiliki potensi untuk memperkuat kebersamaan masyarakat dan mempromosikan ekonomi di daerah tersebut."
     },
     {
       "title": "LRT Jakarta Pastikan Operasional Tetap Normal Usai Penanganan Rembesan Air di Stasiun Manggarai",
@@ -375,11 +375,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: LRT Jakarta mengadakan penanganan preventif dan pemeriksaan fasilitas kelistrikan, namun operasional kereta tetap normal dan beberapa fasilitas kembali berfungsi."
     },
     {
       "title": "Bank Sumsel Babel Dukung Sriwijaya Ranau Gran Fondo 2026, Perkuat Sport Tourism dan Ekonomi Daerah",
@@ -389,11 +389,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positif",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 1 positif, 0 negatif, 0 kata berisiko."
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Dukungan dari Bank Sumsel Babel untuk Sriwijaya Ranau Gran Fondo 2026 menunjukkan kepentingan dalam ekonomi daerah dan pariwisata, namun, tinggi risiko karena potensi konflik atau persaingan antar pemangku kepentingan."
     },
     {
       "title": "KKP Bangun 506 Dapur Perebusan, Percepat Pemulihan Ekonomi Pesisir Aceh",
@@ -403,11 +403,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positif",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 1 positif, 0 negatif, 0 kata berisiko."
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Bantuan dapur perebusan garam dari KKP memperkuat kapasitas produksi dan membuka peluang pemulihan pendapatan, namun tinggi risiko karena potensi penambahan beban operasional yang mungkin mengakibatkan penurunan pendapatan jika tidak dikelola dengan baik."
     },
     {
       "title": "200 Ribu UMKM Bersertifikat Halal Jadi Modal Jateng Kembangkan Wisata Ramah Muslim",
@@ -417,11 +417,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Berita ini menekankan peningkatan jumlah UMKM yang memperoleh sertifikat halal dan program untuk mengembangkan pariwisata ramah Muslim, yang merupakan isu positif. Namun, tingkat risiko tinggi terkait dengan upaya pemerintah untuk memperkuat ekosistem halal dan mengembangkan pariwisata, yang mungkin mengarah pada konflik atau ketidakpuasan dari sektor lain."
     },
     {
       "title": "Jasa Marga dan BPS Perkuat Integrasi Data Lalu Lintas Jalan Tol",
@@ -431,11 +431,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Isi berita fokus pada manfaat positif dari integrasi data, namun tidak mencakup aspek negatif atau risiko yang jelas."
     },
     {
       "title": "MIND ID Gandeng KPK Perkuat Sistem Pelaporan Antikorupsi",
@@ -445,11 +445,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negatif",
-      "risk_score": 8,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 1 negatif, 0 kata berisiko."
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Berita ini menekankan perwakilan antikorupsi dan pengawasan terhadap sumber daya mineral, yang merupakan isu penting dalam konteks korupsi dan keamanan sumber daya nasional. Tidak ada sentimen positif atau negatif yang jelas dalam berita ini, tetapi tingkat risiko tinggi menunjukkan isu-isu penting yang terkait dengan korupsi dan keamanan sumber daya nasional."
     },
     {
       "title": "Ceria Gandeng UMKM Lokal untuk Pengadaan Pakaian APD",
@@ -459,11 +459,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Isi berita menekankan kegiatan yang positif, namun tidak mencakup detail atau evaluasi yang mendalam."
     },
     {
       "title": "Pink Run 2026 di Kota Bogor, Langkah Bersama Menguatkan Pejuang Kanker",
@@ -473,11 +473,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Isi berita menekankan kegiatan positif yang menggalakkan saling mendukung dan meningkatkan kesadaran kesehatan, namun tidak mencakup detail tentang dampak langsung atau potensial risiko yang mungkin timbul dari kegiatan tersebut."
     },
     {
       "title": "Kota Bogor Raih Dua Rekor MURI Lewat Gerakan Deteksi Dini Kanker Payudara",
@@ -487,11 +487,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positif",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 2 positif, 0 negatif, 0 kata berisiko."
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: berita mengandung informasi positif tentang peningkatan kesadaran masyarakat terhadap kesehatan mental dan mentalitas positif."
     },
     {
       "title": "Konsep Glow in the Dark Warnai Pagelaran Gandrung Sewu 2026",
@@ -501,11 +501,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Konsep Glow in the Dark di malam hari dapat menarik perhatian publik dan meningkatkan interaksi antar penari, namun juga dapat menyebabkan kecemasan karena keamanan dan kebersihan yang mungkin terjadi."
     },
     {
       "title": "Ahmad Luthfi Dorong Percepatan Rehabilitasi Usai Karhutla Gunung Sumbing Padam",
@@ -515,11 +515,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negatif",
-      "risk_score": 27,
-      "risk_label": "Sedang",
-      "reason": "Leksikon: 0 positif, 3 negatif, 1 kata berisiko."
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Gubernur meminta percepatan rehabilitasi setelah kejadian berhasil diatasi, menunjukkan keberhasilan dalam menghadapi situasi yang serius."
     },
     {
       "title": "DPRD Kota Bandung Perkuat Regulasi Pengelolaan Barang Milik Daerah",
@@ -529,11 +529,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Peraturan Daerah (Perda) tentang Pengelolaan Barang Milik Daerah memperkuat regulasi dan meningkatkan akuntabilitas, namun tidak ada alasan yang jelas mengenai risiko yang diharapkan."
     },
     {
       "title": "Gaya Kepemimpinan Ahmad Luthfi Jadi Sorotan Akademisi",
@@ -543,11 +543,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Para akademisi menilai gaya kepemimpinan Ahmad Lutfi positif, namun tingkat kepercayaan dan konfirmasi dari data akademis kurang."
     },
     {
       "title": "Ahmad Luthfi Targetkan Investasi Jawa Tengah Capai Rp 110 Triliun pada Akhir 2026",
@@ -557,11 +557,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positif",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 1 positif, 0 negatif, 0 kata berisiko."
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Optimisme terkait investasi Jawa Tengah berada di bawah rata-rata dan belum mencapai target yang ditargetkan pada tahun 2026."
     },
     {
       "title": "Satgas PRR Bikin Sumur Bor untuk Warga Terdampak Banjir Aceh Utara",
@@ -571,11 +571,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negatif",
-      "risk_score": 11,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 1 negatif, 1 kata berisiko."
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Berita ini menangkap keberhasilan dalam mengatasi masalah banjir, yang merupakan isu penting di wilayah tersebut. Namun, tingkat keberhasilan yang ditampilkan (1.198 sumur bor selesai dibangun) tidak sebanding dengan jumlah sumur bor yang masih dalam proses pengerjaan (639 sumur bor). Ini menunjukkan bahwa ada beberapa masalah yang belum terselesaikan dan perlu perhatian lebih lanjut."
     },
     {
       "title": "BNI dan PBSI Dorong Lahirnya Juara Baru Bulu Tangkis Indonesia",
@@ -585,11 +585,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: BNI dan PBSI menggalakkan pembinaan dan regenerasi atlet, yang merupakan langkah positif dalam pembangunan olahraga."
     },
     {
       "title": "BNI Hadirkan Pengalaman Istimewa bagi Nasabah di MotoGP Mandalika 2026",
@@ -599,11 +599,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Pengalaman istimewa yang ditawarkan oleh BNI untuk nasabah tidak memiliki tingkat sentimen positif atau negatif yang jelas, tetapi memiliki tingkat risiko sedang karena potensi peningkatan nilai nasabah."
     },
     {
       "title": "Bank Jatim Resmikan Kantor Cabang Balikpapan",
@@ -613,11 +613,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Berita ini menekankan kehadiran bank di daerah, yang merupakan isu netral dan tidak memiliki tingkat risiko yang tinggi."
     },
     {
       "title": "Abubakar Abdullah Kaya Gagasan, Pendidikan Maluku Utara Menanti Bukti Nyata",
@@ -627,11 +627,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Isi berita fokus pada tantangan Abubakar Abdullah dalam mewujudkan gagasan giat di Maluku Utara, namun tidak ada alasan yang jelas mengapa ini dianggap berbahaya atau berpotensi mengancam keamanan atau kesejahteraan publik."
     },
     {
       "title": "Kabupaten Aceh Tenggara Targetkan Penyerapan TKD 100 Persen",
@@ -641,11 +641,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Realisasi anggaran mencapai 41,5 persen dari alokasi transfer, yang masih jauh dari target 100 persen."
     },
     {
       "title": "Bobby Nasution Dorong IKM Sumut Kembangkan Ekonomi Syariah dan Industri Halal",
@@ -655,11 +655,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Gubernur mengajak IKM untuk kolaborasi dengan pemerintah dalam mengembangkan ekonomi keumatan, perdagangan berbasis syariah, dan industri halal, yang merupakan isu yang positif namun memiliki tingkat risiko tinggi karena potensi konflik antar kelompok."
     },
     {
       "title": "Sekolah Rakyat Ngawi Mulai Beroperasi, Gus Ipul Tekankan Pendidikan Karakter Siswa",
@@ -669,11 +669,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Isi berita fokus pada keberhasilan sekolah rakyat dan tidak menekankan dampak negatif atau alasan lainnya."
     },
     {
       "title": "5 Hadiah Menarik War Trakcil GoPay, dari MacBook Neo hingga Tiket Konser Sal Priadi",
@@ -683,11 +683,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negatif",
-      "risk_score": 9,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 2 negatif, 0 kata berisiko."
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Program menawarkan hadiah menarik dan potongan teka-teki yang menarik untuk pengguna GoPay."
     },
     {
       "title": "Jawa Tengah Raih Juara II MTQ Nasional XXXI 2026",
@@ -697,11 +697,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: berita tentang kemenangan di ajang nasional, yang biasanya dianggap positif, tetapi dalam konteks ini, kemenangan Jawa Tengah dianggap sebagai pembinaan yang baik dan kerja keras yang dilakukan oleh para kafilah, yang bisa dianggap sebagai hal yang positif."
     }
   ],
   "ok_count": 0
