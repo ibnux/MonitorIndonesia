@@ -4,6 +4,20 @@
   "ok": true,
   "items": [
     {
+      "title": "Pemkab Kotabaru Gelar Semiloka Kajian Komunitas Adat Terpencil",
+      "link": "https://nasional.tempo.co/read/2125565/pemkab-kotabaru-gelar-semiloka-kajian-komunitas-adat-terpencil",
+      "summary": "Pemkab Kotabaru menggelar Semiloka Kajian KAT untuk mendorong pemberdayaan masyarakat adat Desa Limbur yang berbasis kearifan lokal.",
+      "published": "",
+      "media": "Tempo news",
+      "content": "",
+      "fetched_ok": false,
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Isi berita fokus pada acara yang positif dan berhubungan dengan pemberdayaan masyarakat adat, namun tidak mencakup alasan yang mendalam atau detail tentang proses atau hasil dari acara tersebut."
+    },
+    {
       "title": "FKKA Perjuangkan Dana Otsus Aceh, Dorong Pemerataan Pembangunan Kabupaten dan Kota",
       "link": "https://nasional.tempo.co/read/2125407/fkka-perjuangkan-dana-otsus-aceh-dorong-pemerataan-pembangunan-kabupaten-dan-kota",
       "summary": "FKKA memperjuangkan Dana Otsus Aceh tanpa batas waktu serta mendorong pembagian anggaran yang adil dan pemerataan pembangunan daerah",
@@ -688,20 +702,6 @@
       "risk_score": 85,
       "risk_label": "Tinggi",
       "reason": "AI: Isi berita menekankan kegiatan positif yang menggalakkan saling mendukung dan meningkatkan kesadaran kesehatan, namun tidak mencakup detail tentang dampak langsung atau potensial risiko yang mungkin timbul dari kegiatan tersebut."
-    },
-    {
-      "title": "Kota Bogor Raih Dua Rekor MURI Lewat Gerakan Deteksi Dini Kanker Payudara",
-      "link": "https://nasional.tempo.co/read/2122742/kota-bogor-raih-dua-rekor-muri-lewat-gerakan-deteksi-dini-kanker-payudara",
-      "summary": "Yayasan Kanker Indonesia (YKI) Cabang Kota Bogor meraih dua rekor MURI setelah berhasil menggerakkan ribuan perempuan mengikuti pemeriksaan deteksi dini kanker secara gratis sepanjang Oktober 2026.",
-      "published": "",
-      "media": "Tempo news",
-      "content": "",
-      "fetched_ok": false,
-      "sentiment_score": 0.5,
-      "sentiment_label": "Netral",
-      "risk_score": 85,
-      "risk_label": "Tinggi",
-      "reason": "AI: berita mengandung informasi positif tentang peningkatan kesadaran masyarakat terhadap kesehatan mental dan mentalitas positif."
     }
   ],
   "ok_count": 0
