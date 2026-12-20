@@ -4,6 +4,20 @@
   "ok": true,
   "items": [
     {
+      "title": "Pemkot Surabaya Umumkan Pemenang Kampung Pancasila 2026",
+      "link": "https://nasional.tempo.co/read/2126002/pemkot-surabaya-umumkan-pemenang-kampung-pancasila-2026",
+      "summary": "Pemkot Surabaya mengumumkan pemenang Kampung Pancasila 2026 dengan penilaian lingkungan, sosial budaya, ekonomi, dan kemasyarakatan.",
+      "published": "",
+      "media": "Tempo news",
+      "content": "",
+      "fetched_ok": false,
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Pemkot Surabaya mengumumkan pemenang dalam acara Kampung Pancasila 2026, yang merupakan acara penting dalam kehidupan masyarakat Surabaya. Hasilnya tidak mencerminkan tingkat keberhasilan atau kegagalan dalam hal apapun, tetapi lebih merupakan acara yang dilakukan untuk mengevaluasi dan memperbaiki lingkungan, sosial budaya, ekonomi, dan kemasyarakatan di Kampung Pancasila."
+    },
+    {
       "title": "Wali Kota Banda Aceh Illiza Sa'aduddin Djamal Raih Penghargaan STAR-CF Awards 2026",
       "link": "https://nasional.tempo.co/read/2125598/wali-kota-banda-aceh-illiza-saaduddin-djamal-raih-penghargaan-star-cf-awards-2026",
       "summary": "Wali Kota Banda Aceh Illiza Sa'aduddin Djamal meraih STAR-CF Awards 2026 atas penguatan tata kelola BLUD dan BUMD.",
@@ -688,20 +702,6 @@
       "risk_score": 85,
       "risk_label": "Tinggi",
       "reason": "AI: Berita ini menekankan perwakilan antikorupsi dan pengawasan terhadap sumber daya mineral, yang merupakan isu penting dalam konteks korupsi dan keamanan sumber daya nasional. Tidak ada sentimen positif atau negatif yang jelas dalam berita ini, tetapi tingkat risiko tinggi menunjukkan isu-isu penting yang terkait dengan korupsi dan keamanan sumber daya nasional."
-    },
-    {
-      "title": "Ceria Gandeng UMKM Lokal untuk Pengadaan Pakaian APD",
-      "link": "https://nasional.tempo.co/read/2122764/ceria-gandeng-umkm-lokal-untuk-pengadaan-pakaian-apd",
-      "summary": "PT Ceria Nugraha Indotama menggandeng UMKM penjahit lokal di Kecamatan Wolo, Kabupaten Kolaka, untuk memenuhi kebutuhan pakaian kerja karyawan sekaligus membuka peluang usaha dan memperkuat perekonomian masyarakat sekitar.",
-      "published": "",
-      "media": "Tempo news",
-      "content": "",
-      "fetched_ok": false,
-      "sentiment_score": 0.5,
-      "sentiment_label": "Netral",
-      "risk_score": 50,
-      "risk_label": "Sedang",
-      "reason": "AI: Isi berita menekankan kegiatan yang positif, namun tidak mencakup detail atau evaluasi yang mendalam."
     }
   ],
   "ok_count": 0
