@@ -4,6 +4,48 @@
   "ok": true,
   "items": [
     {
+      "title": "Inovasi Layanan COD Emas ANTAM Raih Lima Penghargaan Internasional",
+      "link": "https://nasional.tempo.co/read/2126300/inovasi-layanan-cod-emas-antam-raih-lima-penghargaan-internasional",
+      "summary": "Layanan COD Emas ANTAM meraih lima penghargaan internasional dari MarkPlus berkat inovasi transaksi emas lewat pembayaran di tempat.",
+      "published": "",
+      "media": "Tempo news",
+      "content": "",
+      "fetched_ok": false,
+      "sentiment_score": 0.0,
+      "sentiment_label": "Netral",
+      "risk_score": 0,
+      "risk_label": "Rendah",
+      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+    },
+    {
+      "title": "Dari Pulau Obi ke Bangku Kuliah: Meniti Asa di Tanah Rantau",
+      "link": "https://nasional.tempo.co/read/2126289/dari-pulau-obi-ke-bangku-kuliah-meniti-asa-di-tanah-rantau",
+      "summary": "Sebanyak 120 mahasiswa asal Pulau Obi menerima Beasiswa Harita Gemilang pada 2026. Jumlah tersebut dua kali lipat dari jumlah penerima saat program ini dimulai pada 2024.",
+      "published": "",
+      "media": "Tempo news",
+      "content": "",
+      "fetched_ok": false,
+      "sentiment_score": 0.0,
+      "sentiment_label": "Netral",
+      "risk_score": 0,
+      "risk_label": "Rendah",
+      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+    },
+    {
+      "title": "Jangan Tunggu Bocor: Lindungi Bangunan dengan Waterproofing yang Tepat",
+      "link": "https://nasional.tempo.co/read/2126286/jangan-tunggu-bocor-lindungi-bangunan-dengan-waterproofing-yang-tepat",
+      "summary": "Kenali tanda-tanda kebocoran di dinding dan dak beton serta pilih solusi waterproofing Consol sesuai kondisi dan kebutuhan bangunan.",
+      "published": "",
+      "media": "Tempo news",
+      "content": "",
+      "fetched_ok": false,
+      "sentiment_score": 0.0,
+      "sentiment_label": "Netral",
+      "risk_score": 0,
+      "risk_label": "Rendah",
+      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+    },
+    {
       "title": "Perkuat Perlindungan Mangrove, KKP Siapkan Tata Kelola Proyek Karbon Biru 2027",
       "link": "https://nasional.tempo.co/read/2126037/perkuat-perlindungan-mangrove-kkp-siapkan-tata-kelola-proyek-karbon-biru-2027",
       "summary": "KKP memperkuat perlindungan mangrove serta menyiapkan tata kelola proyek karbon biru untuk mendukung target perdagangan karbon 2027.",
@@ -660,48 +702,6 @@
       "risk_score": 0,
       "risk_label": "Rendah",
       "reason": "Leksikon: 1 positif, 0 negatif, 0 kata berisiko."
-    },
-    {
-      "title": "KKP Bangun 506 Dapur Perebusan, Percepat Pemulihan Ekonomi Pesisir Aceh",
-      "link": "https://nasional.tempo.co/read/2123221/kkp-bangun-506-dapur-perebusan-percepat-pemulihan-ekonomi-pesisir-aceh",
-      "summary": "Bantuan dapur perebusan garam dari Kementerian Kelautan dan Perikanan mendorong peningkatan kapasitas produksi hingga 120 kilogram per proses sekaligus membuka peluang pemulihan pendapatan masyarakat pesisir Aceh pascabencana.",
-      "published": "",
-      "media": "Tempo news",
-      "content": "",
-      "fetched_ok": false,
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positif",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 1 positif, 0 negatif, 0 kata berisiko."
-    },
-    {
-      "title": "200 Ribu UMKM Bersertifikat Halal Jadi Modal Jateng Kembangkan Wisata Ramah Muslim",
-      "link": "https://nasional.tempo.co/read/2123199/200-ribu-umkm-bersertifikat-halal-jadi-modal-jateng-kembangkan-wisata-ramah-muslim",
-      "summary": "Sebanyak 200.815 UMKM di Jawa Tengah telah memperoleh sertifikat halal melalui program Sehati, seiring upaya pemerintah provinsi memperkuat ekosistem halal dan mengembangkan pariwisata ramah muslim pada 2027.",
-      "published": "",
-      "media": "Tempo news",
-      "content": "",
-      "fetched_ok": false,
-      "sentiment_score": 0.0,
-      "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
-    },
-    {
-      "title": "Jasa Marga dan BPS Perkuat Integrasi Data Lalu Lintas Jalan Tol",
-      "link": "https://nasional.tempo.co/read/2123195/jasa-marga-dan-bps-perkuat-integrasi-data-lalu-lintas-jalan-tol",
-      "summary": "Jasa Marga dan BPS memperkuat integrasi data statistik dan lalu lintas jalan tol untuk meningkatkan akurasi prediksi mobilitas, mendukung pengambilan keputusan bisnis, serta memantau dinamika pertumbuhan ekonomi antarwilayah.",
-      "published": "",
-      "media": "Tempo news",
-      "content": "",
-      "fetched_ok": false,
-      "sentiment_score": 0.0,
-      "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
     }
   ],
   "ok_count": 0
