@@ -4,6 +4,20 @@
   "ok": true,
   "items": [
     {
+      "title": "Li Claudia Sampaikan Empati kepada Warga Kampung Aceh, Ajak Masyarakat Bersama Jaga Batam",
+      "link": "https://nasional.tempo.co/read/2126318/li-claudia-sampaikan-empati-kepada-warga-kampung-aceh-ajak-masyarakat-bersama-jaga-batam",
+      "summary": "Li Claudia menyampaikan empati kepada warga Kampung Aceh dan mengajak masyarakat menjaga keharmonisan serta iklim positif Batam.",
+      "published": "",
+      "media": "Tempo news",
+      "content": "",
+      "fetched_ok": false,
+      "sentiment_score": 1.0,
+      "sentiment_label": "Positif",
+      "risk_score": 0,
+      "risk_label": "Rendah",
+      "reason": "Leksikon: 1 positif, 0 negatif, 0 kata berisiko."
+    },
+    {
       "title": "Inovasi Layanan COD Emas ANTAM Raih Lima Penghargaan Internasional",
       "link": "https://nasional.tempo.co/read/2126300/inovasi-layanan-cod-emas-antam-raih-lima-penghargaan-internasional",
       "summary": "Layanan COD Emas ANTAM meraih lima penghargaan internasional dari MarkPlus berkat inovasi transaksi emas lewat pembayaran di tempat.",
@@ -688,20 +702,6 @@
       "risk_score": 0,
       "risk_label": "Rendah",
       "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
-    },
-    {
-      "title": "Bank Sumsel Babel Dukung Sriwijaya Ranau Gran Fondo 2026, Perkuat Sport Tourism dan Ekonomi Daerah",
-      "link": "https://nasional.tempo.co/read/2123664/bank-sumsel-babel-dukung-sriwijaya-ranau-gran-fondo-2026-perkuat-sport-tourism-dan-ekonomi-daerah",
-      "summary": "Sriwijaya Ranau Gran Fondo 2026 menjadi momentum pengembangan pariwisata berbasis olahraga sekaligus mendorong pertumbuhan ekonomi masyarakat melalui dukungan dan kolaborasi berbagai pemangku kepentingan, termasuk Bank Sumsel Babel.",
-      "published": "",
-      "media": "Tempo news",
-      "content": "",
-      "fetched_ok": false,
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positif",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 1 positif, 0 negatif, 0 kata berisiko."
     }
   ],
   "ok_count": 0
