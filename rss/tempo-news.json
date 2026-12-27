@@ -4,6 +4,20 @@
   "ok": true,
   "items": [
     {
+      "title": "Survei LSI: 76 Persen Warga Puas dengan Kinerja Pemkot Cilegon di Bawah Kepemimpinan Robinsar",
+      "link": "https://nasional.tempo.co/read/2126410/survei-lsi-76-persen-warga-puas-dengan-kinerja-pemkot-cilegon-di-bawah-kepemimpinan-robinsar",
+      "summary": "Hasil survei LSI menunjukkan 76 persen warga puas terhadap pembangunan Kota Cilegon, sementara masyarakat berharap pemerintah memprioritaskan lapangan kerja, pendidikan, dan infrastruktur.",
+      "published": "",
+      "media": "Tempo news",
+      "content": "",
+      "fetched_ok": false,
+      "sentiment_score": 0.0,
+      "sentiment_label": "Netral",
+      "risk_score": 0,
+      "risk_label": "Rendah",
+      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+    },
+    {
       "title": "Li Claudia Sampaikan Empati kepada Warga Kampung Aceh, Ajak Masyarakat Bersama Jaga Batam",
       "link": "https://nasional.tempo.co/read/2126318/li-claudia-sampaikan-empati-kepada-warga-kampung-aceh-ajak-masyarakat-bersama-jaga-batam",
       "summary": "Li Claudia menyampaikan empati kepada warga Kampung Aceh dan mengajak masyarakat menjaga keharmonisan serta iklim positif Batam.",
@@ -679,20 +693,6 @@
       "title": "Gubernur Ahmad Luthfi Ikuti Borobudur Marathon 2026",
       "link": "https://nasional.tempo.co/read/2123676/gubernur-ahmad-luthfi-ikuti-borobudur-marathon-2026",
       "summary": "Gubernur Jawa Tengah Ahmad Luthfi membaur bersama 12.500 pelari dalam Bank Jateng Borobudur Marathon 2026 yang tidak hanya menjadi ajang olahraga, tetapi juga memperkuat kebersamaan masyarakat dan mendorong perekonomian Magelang.",
-      "published": "",
-      "media": "Tempo news",
-      "content": "",
-      "fetched_ok": false,
-      "sentiment_score": 0.0,
-      "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
-    },
-    {
-      "title": "LRT Jakarta Pastikan Operasional Tetap Normal Usai Penanganan Rembesan Air di Stasiun Manggarai",
-      "link": "https://nasional.tempo.co/read/2123666/lrt-jakarta-pastikan-operasional-tetap-normal-usai-penanganan-rembesan-air-di-stasiun-manggarai",
-      "summary": "LRT Jakarta melakukan penanganan preventif dan pemeriksaan fasilitas kelistrikan akibat rembesan air di Stasiun Manggarai, sementara operasional perjalanan kereta tetap berjalan normal dan seluruh fasilitas berangsur kembali berfungsi.",
       "published": "",
       "media": "Tempo news",
       "content": "",
