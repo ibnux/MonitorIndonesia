@@ -11,11 +11,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Isi berita menunjukkan keseimbangan antara kepuasan warga terhadap pembangunan dan harapan mereka terhadap peningkatan dalam aspek lain seperti lapangan kerja, pendidikan, dan infrastruktur."
     },
     {
       "title": "Li Claudia Sampaikan Empati kepada Warga Kampung Aceh, Ajak Masyarakat Bersama Jaga Batam",
@@ -25,11 +25,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positif",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 1 positif, 0 negatif, 0 kata berisiko."
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Judul dan isi berita menunjukkan sifat netral dan tidak ada tingkat risiko yang jelas."
     },
     {
       "title": "Inovasi Layanan COD Emas ANTAM Raih Lima Penghargaan Internasional",
@@ -39,11 +39,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Layanan COD Emas ANTAM meraih penghargaan internasional, yang merupakan keberhasilan dalam bidang teknologi dan inovasi."
     },
     {
       "title": "Dari Pulau Obi ke Bangku Kuliah: Meniti Asa di Tanah Rantau",
@@ -53,11 +53,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Isi berita menekankan peningkatan jumlah penerima beasiswa, yang dianggap positif oleh analis, namun tingkat peningkatan ini berada di bawah batas yang diharapkan, yang dianggap negatif oleh analis."
     },
     {
       "title": "Jangan Tunggu Bocor: Lindungi Bangunan dengan Waterproofing yang Tepat",
@@ -65,13 +65,13 @@
       "summary": "Kenali tanda-tanda kebocoran di dinding dan dak beton serta pilih solusi waterproofing Consol sesuai kondisi dan kebutuhan bangunan.",
       "published": "",
       "media": "Tempo news",
-      "content": "INFO TEMPO - Kebocoran sering kali muncul bukan karena hujan yang terlalu deras, tetapi karena air sudah menemukan jalan masuk ke dalam bangunan. Retak rambut, beton yang berpori, sambungan yang terbuka, hingga lapisan pelindung yang mulai menua dapat menjadi titik awal masuknya air.\n\nMenariknya, beton sebenarnya bukan material yang benar-benar kedap air. Beton memiliki pori dan kapiler yang memungkinkan air bergerak masuk apabila permukaannya terus terpapar kelembapan. Karena itu, dinding luar dan dak beton yang terlihat “masih baik-baik saja” belum tentu benar-benar aman dari penetrasi air.\n\nScroll ke bawah untuk melanjutkan membaca\n\nInilah alasan pencegahan dengan waterproofing perlu dilakukan tanpa menunggu air merembes di plafon dan dinding. Waterproofing dapat dipandang sebagai tindakan perlindungan sebelum kerusakan berkembang menjadi masalah yang lebih mahal.\n\nJangan Tunggu sampai Bocor: Kenali Tanda-Tandanya\n\nJangan Tunggu sampai Bocor: Kenali Tanda-Tandanya\n\nTidak semua permukaan beton harus langsung di-waterproofing. Namun, ada beberapa tanda yang dapat menjadi indikasi bahwa dinding atau dak mulai membutuhkan perlindungan tambahan.\n\nPada dinding luar, tanda-tanda tersebut dapat berupa retak rambut atau retakan kecil pada permukaan, cat yang menggelembung, mengelupas, atau mudah rusak, munculnya noda lembap setelah hujan, serta pertumbuhan lumut atau jamur. Permukaan beton yang terlihat sangat berpori, bagian dinding yang terus-menerus terkena hujan, hingga munculnya rembesan pada sisi dalam dinding juga perlu diperhatikan.\n\nBeberapa tanda kebocoran dapat dikenali melalui perubahan kondisi fisik pada dinding luar maupun dak beton. Dok. Waterproofing\n\nSementara itu, pada dak beton, tanda-tanda yang perlu diwaspadai meliputi munculnya noda air pada plafon di bawah dak, rembesan setelah hujan, retak rambut pada permukaan dak, serta air yang cenderung menggenang. Kondisi lapisan waterproofing lama yang sudah retak atau mengelupas, permukaan beton yang mulai mengalami pelapukan, serta paparan panas dan hujan secara terus-menerus juga menjadi pertimbangan dalam menentukan kebutuhan perlindungan tambahan.\n\nSemakin banyak tanda tersebut ditemukan, semakin penting untuk melakukan pemeriksaan terhadap kondisi permukaan dan sistem perlindungan terhadap air.\n\nMengapa Dak Beton Sangat Rentan?\n\nMengapa Dak Beton Sangat Rentan?\n\nDak beton merupakan salah satu bagian bangunan yang menerima kombinasi paparan paling berat. Pada siang hari, permukaannya menerima panas matahari. Ketika hujan turun, permukaan mengalami perubahan kondisi secara cepat. Air kemudian dapat masuk melalui pori, retak rambut, sambungan, atau detail di sekitar saluran pembuangan.\n\nMasalahnya tidak selalu langsung terlihat dari atas. Air dapat bergerak melalui celah dan pori beton sebelum akhirnya muncul sebagai noda atau rembesan di bagian bawah dak. Karena itu, titik munculnya kebocoran di plafon belum tentu sama dengan lokasi masuknya air di atas dak.\n\nFakta ini menjadi salah satu alasan mengapa memperbaiki noda bocor dari sisi dalam saja sering kali tidak menyelesaikan sumber masalah. Sumber masuknya air tetap perlu dicari dan sistem perlindungan pada sisi yang terpapar air perlu dipertimbangkan.\n\nDinding Luar Juga Tidak Kalah Penting\n\nDinding Luar Juga Tidak Kalah Penting\n\nDinding eksterior sering dianggap cukup dilindungi hanya dengan cat. Padahal, cat dekoratif dan waterproofing memiliki fungsi yang berbeda.\n\nCat terutama ditujukan untuk memberikan warna dan perlindungan permukaan, sedangkan sistem waterproofing dirancang untuk membentuk lapisan yang membantu menghambat penetrasi air.\n\nPada dinding yang terus terpapar hujan, retakan rambut yang kecil dapat menjadi jalur masuk air. Jika kelembapan terus bertahan di dalam material, masalah dapat berkembang menjadi pengelupasan finishing, noda lembap, pertumbuhan lumut, bahkan kerusakan pada bagian bangunan yang berhubungan dengan dinding tersebut.\n\nKarena itu, dinding luar dengan paparan hujan tinggi, retak rambut, atau tanda rembesan merupakan kandidat yang layak diperiksa untuk waterproofing.\n\nNamun, Tidak Semua Permukaan Bisa Langsung Di-waterproofing\n\nNamun, Tidak Semua Permukaan Bisa Langsung Di-waterproofing\n\nWaterproofing bukanlah cara untuk “menyembunyikan” beton yang rusak. Sebelum aplikasi, permukaan harus diperiksa dan dipersiapkan. Debu, minyak, kotoran, material yang lepas, lumut, serta lapisan lama yang tidak melekat harus dibersihkan. Retak atau kerusakan yang membutuhkan perbaikan juga perlu ditangani terlebih dahulu.\n\nPermukaan yang tidak dipersiapkan dengan baik dapat menyebabkan masalah adhesi dan memperpendek umur sistem waterproofing. Bahkan produk waterproofing yang baik tetap membutuhkan substrat yang sesuai agar dapat bekerja sebagaimana mestinya. Dengan kata lain, perbaiki terlebih dahulu permukaan substrat yang rusak sebelum memilih sistem waterproofing dan metode aplikasi yang tepat untuk menjamin ketahanan waterproofing.\n\nWaterproofing Tidak Bisa Dipukul Rata\n\nWaterproofing Tidak Bisa Dipukul Rata\n\nKondisi dinding luar tentu berbeda dengan dak beton. Dak yang menerima genangan membutuhkan pertimbangan yang berbeda dengan dinding vertikal. Area yang mengalami pergerakan juga dapat membutuhkan sistem yang berbeda dengan permukaan yang relatif stabil.\n\nKarena itu, pemilihan waterproofing sebaiknya bukan didasarkan pada pertanyaan “Produk mana yang paling kuat?”, melainkan pada pertanyaan berikut:\n\n“Sistem mana yang paling sesuai dengan kondisi permukaan dan risiko air pada area tersebut?”\n\nConsol menyediakan beberapa jenis solusi waterproofing yang dapat disesuaikan dengan kebutuhan tersebut.\n\n1. Consol Roofgard – Untuk Perlindungan Eksterior\n\nDiformulasikan khusus untuk dak beton yang membutuhkan lapisan antiair sekaligus perlindungan terhadap cuaca, Consol Roofgard dapat menjadi salah satu pilihan.\n\nConsol Roofgard merupakan pelapis antibocor berbasis styrene acrylic yang ditujukan untuk melindungi permukaan beton dari hujan dan sinar UV. Produk ini cocok digunakan pada dak beton.\n\nCocok dipertimbangkan untuk:\n\npermukaan beton yang terpapar hujan;\n\narea eksterior yang membutuhkan coating waterproofing ;\n\nperlindungan permukaan terhadap cuaca.\n\n2. Consol Lastic 290 – Saat Fleksibilitas Menjadi Pertimbangan\n\nUntuk dak, balkon, dinding luar, dan permukaan yang memiliki risiko retak rambut atau pergerakan kecil, Consol Lastic 290 menawarkan pendekatan waterproofing berbasis coating yang fleksibel.\n\nProduk ini menggunakan kombinasi polyurethane dan styrene acrylate serta dirancang untuk aplikasi eksterior. Karakteristik fleksibilitasnya membantu lapisan mengikuti pergerakan kecil pada substrat, sementara ketahanan terhadap UV mendukung penggunaannya pada area yang terpapar cuaca.\n\nCocok dipertimbangkan untuk:\n\ndak beton;\n\nbalkon;\n\ndinding luar;\n\npermukaan dengan retak rambut;\n\narea yang membutuhkan lapisan waterproofing fleksibel.\n\n3. Consol Top 1007 – Untuk Area yang Membutuhkan Coating Cementitious\n\nTidak semua waterproofing harus berupa coating polimer. Consol Top 1007 merupakan waterproofing semen dua komponen yang dapat digunakan pada aplikasi internal maupun eksternal.\n\nProduk ini ditujukan untuk permukaan beton, bata, dan mortar serta dapat digunakan pada area seperti kamar mandi, kolam renang, dan kolam ikan. Karakteristiknya sebagai coating cementitious membuatnya berbeda dari sistem waterproofing coating berbasis polimer.\n\nCocok dipertimbangkan untuk:\n\nkamar mandi;\n\nkolam;\n\nbeton dan mortar;\n\narea yang membutuhkan lapisan kedap air berbasis semen.\n\n4. Consol Bituseal – Ketika Memerlukan Sistem Membran\n\nUntuk proyek yang membutuhkan sistem membran waterproofing, Consol Bituseal menawarkan pendekatan yang berbeda dari coating.\n\nSalah satu produknya, Consol Bituseal 3000 HS, merupakan membran bitumen termodifikasi APP dengan penguatan yang memberikan sifat mekanis, seperti kekuatan tarik, ketahanan sobek, dan ketahanan terhadap tusukan. Sistem ini direkomendasikan, antara lain, untuk atap baru maupun perbaikan atap lama, struktur bawah tanah, area basah, dan teras.\n\nSistem membran seperti ini menjadi pertimbangan menarik ketika proyek membutuhkan lapisan waterproofing berbentuk lembaran dengan karakteristik mekanis yang lebih terkontrol dibandingkan dengan sekadar coating tipis.\n\n5. Consol PVC Membrane – Untuk Sistem Membran dengan Tuntutan Lebih Tinggi\n\nUntuk kondisi tertentu yang membutuhkan membran dengan fleksibilitas dan ketahanan terhadap deformasi substrat, Consol PVC Roofgarden Waterproofing dapat menjadi pilihan sistem membran PVC.\n\nProduk ini memiliki penguatan jaring poliester, ketahanan terhadap UV, fleksibilitas terhadap kontraksi atau deformasi substrat, serta ketahanan terhadap penetrasi akar. Karena karakteristik tersebut, sistem ini direkomendasikan untuk aplikasi seperti roof garden, atap gedung, atap garasi, dan beberapa struktur lainnya.\n\nMenariknya, ketahanan terhadap penetrasi akar membuat sistem membran PVC seperti ini relevan untuk konsep atap hijau, yakni ketika lapisan waterproofing tidak hanya berhadapan dengan air, tetapi juga dengan lingkungan yang memiliki potensi kontak dengan akar tanaman.\n\n6. Consol Lastic 777 PA – Ketika Waterproofing Juga Membutuhkan Perlindungan Permukaan\n\nBerbeda dengan Lastic 290 yang berfokus pada waterproofing fleksibel eksterior, Consol Lastic 777 PA merupakan sistem resin polyaspartic dua komponen yang dirancang sebagai lapisan atas dengan karakteristik cepat kering, tahan UV, fleksibel, serta memiliki ketahanan mekanis dan kimia yang baik.\n\nProduk ini lebih relevan untuk kebutuhan permukaan dengan tuntutan performa dan finishing tertentu, misalnya gudang, area penyimpanan bahan kimia, laboratorium, area persiapan makanan, dan area dekoratif.\n\nJadi, Produk Mana untuk Kondisi Apa?\n\nJadi, Produk Mana untuk Kondisi Apa?\n\nPemilihan produk dapat disesuaikan dengan kondisi dan kebutuhan area. Untuk dak beton luar yang terkena hujan dan UV, Consol Roofgard dapat dipertimbangkan. Sementara itu, Consol Lastic 290 ditujukan untuk dak beton dan dinding eksterior dengan kebutuhan fleksibilitas.\n\nUntuk area beton, mortar, kamar mandi, dan kolam, produk yang dapat digunakan adalah Consol Top 1007. Adapun untuk atap atau teras yang membutuhkan sistem membran bitumen, Consol Bituseal dapat dipertimbangkan, sedangkan untuk kebutuhan roof garden atau membran PVC, Consol PVC Membrane dapat digunakan.\n\nSementara itu, Consol Lastic 777 PA dapat dipertimbangkan untuk area dengan tuntutan ketahanan terhadap UV, ketahanan kimia dan mekanis, serta finishing tertentu.\n\nPemilihan tersebut tetap perlu disesuaikan dengan kondisi substrat, detail konstruksi, tingkat paparan air, dan metode aplikasi yang direkomendasikan untuk masing-masing produk.\n\nWaterproofing Bukan Sekadar Menghentikan Bocor\n\nWaterproofing Bukan Sekadar Menghentikan Bocor\n\nTujuan waterproofing yang baik bukan hanya membuat air berhenti masuk pada hari ini. Perlindungan yang tepat juga membantu mengurangi paparan air terhadap material bangunan dan mengurangi risiko masalah kelembapan berkembang menjadi kerusakan yang lebih besar.\n\nKarena itu, jangan menunggu sampai kebocoran menjadi parah untuk mulai memeriksa kondisi dinding dan dak.\n\nSemakin cepat masalah dikenali, semakin banyak pilihan sistem yang dapat dipertimbangkan.\n\nYang paling penting, jangan memilih waterproofing hanya berdasarkan nama produk. Pilih sistem berdasarkan masalah yang ingin diselesaikan.\n\nDengan rangkaian Consol Bituseal, Consol Top 1007, Consol Roofgard, Consol Lastic 290, Consol Lastic 777 PA, hingga Consol PVC Membrane, kebutuhan waterproofing dapat dipertimbangkan berdasarkan karakteristik dan kondisi masing-masing area, mulai dari dinding luar dan dak beton hingga area basah, atap, roof garden, dan lingkungan dengan tuntutan perlindungan yang lebih tinggi.\n\nBangunan yang baik bukan hanya bangunan yang terlihat kokoh dari luar, tetapi juga bangunan yang mampu mencegah air masuk ke tempat yang seharusnya tetap kering.(*)",
-      "fetched_ok": true,
-      "sentiment_score": -0.1,
+      "content": "",
+      "fetched_ok": false,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 2,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 9 positif, 11 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Isi berita fokus pada solusi waterproofing yang tepat untuk mengatasi bocoran, namun tidak menyebutkan dampak atau efek samping yang mungkin timbul dari proses ini."
     },
     {
       "title": "Perkuat Perlindungan Mangrove, KKP Siapkan Tata Kelola Proyek Karbon Biru 2027",
@@ -81,11 +81,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Kabar ini menekankan pada upaya KKP untuk memperkuat perlindungan mangrove dan menyiapkan proyek karbon biru, yang merupakan tindakan positif dalam bidang lingkungan. Namun, tingkat risik yang tinggi menunjukkan bahwa proyek ini mungkin menghadapi beberapa tantangan seperti biaya dan kesulitan implementasi."
     },
     {
       "title": "Pemkot Surabaya Umumkan Pemenang Kampung Pancasila 2026",
@@ -95,11 +95,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Pemkot Surabaya mengumumkan pemenang dalam acara Kampung Pancasila 2026, yang merupakan acara penting dalam kehidupan masyarakat Surabaya. Hasilnya tidak mencerminkan tingkat keberhasilan atau kegagalan dalam hal apapun, tetapi lebih merupakan acara yang dilakukan untuk mengevaluasi dan memperbaiki lingkungan, sosial budaya, ekonomi, dan kemasyarakatan di Kampung Pancasila."
     },
     {
       "title": "Wali Kota Banda Aceh Illiza Sa'aduddin Djamal Raih Penghargaan STAR-CF Awards 2026",
@@ -109,11 +109,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Isi berita fokus pada penghargaan yang diterima oleh wali kota, namun tidak menekankan dampak atau efeknya pada kesejahteraan atau keberhasilan pemerintahan."
     },
     {
       "title": "Pemkab Kotabaru Gelar Semiloka Kajian Komunitas Adat Terpencil",
@@ -123,11 +123,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Isi berita fokus pada acara yang positif dan berhubungan dengan pemberdayaan masyarakat adat, namun tidak mencakup alasan yang mendalam atau detail tentang proses atau hasil dari acara tersebut."
     },
     {
       "title": "FKKA Perjuangkan Dana Otsus Aceh, Dorong Pemerataan Pembangunan Kabupaten dan Kota",
@@ -137,11 +137,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: berita fokus pada perjuangan FKKA untuk mendapatkan dana Otsus Aceh dan mendorong pemerataan pembangunan, tanpa menunjukkan sentimen positif atau negatif spesifik"
     },
     {
       "title": "Padang Panjang Raih Penghargaan Parahita Ekapraya 2026 Kategori Utama",
@@ -151,11 +151,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Padang Panjang mendapatkan penghargaan yang signifikan untuk komitmennya dalam mewujudkan kesetaraan gender dalam pembangunan, yang merupakan hal positif."
     },
     {
       "title": "Pemkab Klungkung Raih Penghargaan dari Ditjen Pemasyarakatan",
@@ -165,11 +165,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Pemkab Klungkung mendapatkan penghargaan dari Ditjen Pemasyarakatan RI atas dukungannya terhadap pembinaan dan pemberdayaan warga binaan, yang merupakan isu netral dan tidak memiliki tingkat risiko yang tinggi atau rendah."
     },
     {
       "title": "Bupati Satria dan Forkopimda Klungkung Perkuat Sinergi Antisipasi Kerawanan",
@@ -179,11 +179,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Bupati dan Forkopimda memperkuat koordinasi untuk mengantisipasi kerawanan, yang merupakan isu penting dan sensitif dalam konteks Natal dan Tahun Baru."
     },
     {
       "title": "Bupati Satria Dorong Perluasan Jaminan Sosial Ketenagakerjaan Melalui Sinergi Desa di Klungkung",
@@ -193,11 +193,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Bupati Klungkung I Made Satria mengingatkan pentingnya sinergi desa dalam memperluas perlindungan jaminan sosial ketenagakerjaan, yang merupakan isu yang netral dan tidak memiliki tingkat risiko yang tinggi."
     },
     {
       "title": "Bupati Sukabumi Hadiri Rapat Paripurna DPRD, Bahas Hasil Reses dan Perubahan Propemperda 2026",
@@ -221,11 +221,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Musasapun mengapresiasi pemerintahan Prabowo, namun tidak ada alasan yang mendukung atau menyinggung aspek tertentu yang dapat dianggap berbahaya."
     },
     {
       "title": "Pekanbaru Raih Penghargaan Parahita Ekapraya 2026 Kategori Mentor",
@@ -233,13 +233,13 @@
       "summary": "Pekanbaru meraih Penghargaan Parahita Ekapraya 2026 kategori Mentor berkat komitmen Agung-Markarius mewujudkan pembangunan inklusif.",
       "published": "",
       "media": "Tempo news",
-      "content": "INFO TEMPO – Pemerintah Kota (Pemko) Pekanbaru kembali menorehkan prestasi membanggakan di tingkat nasional. Di bawah kepemimpinan Wali Kota Pekanbaru Agung Nugroho dan Wakil Wali Kota Markarius Anwar, Pekanbaru berhasil meraih Penghargaan Parahita Ekapraya (APE) Tahun 2026 kategori Mentor.\n\nPenghargaan dari Kementerian Pemberdayaan Perempuan dan Perlindungan Anak (KemenPPPA) Republik Indonesia tersebut diterima langsung oleh Wakil Wali Kota Pekanbaru H. Markarius Anwar dalam acara penganugerahan yang berlangsung di Balairung Soesilo Soedarman, Gedung Sapta Pesona Kementerian Pariwisata, Jakarta, Kamis, 10 Desember 2026.\n\nPenghargaan Parahita Ekapraya merupakan bentuk apresiasi pemerintah pusat kepada kementerian, lembaga, dan pemerintah daerah atas komitmen serta keberhasilan dalam mewujudkan kesetaraan gender melalui kebijakan, program, dan pelaksanaan pembangunan.\n\nKeberhasilan meraih kategori Mentor menjadi bukti komitmen Pemko Pekanbaru dalam mengintegrasikan pengarusutamaan gender (PUG) ke dalam berbagai aspek penyelenggaraan pemerintahan dan pembangunan daerah.\n\nDi bawah kepemimpinan Agung–Markarius, pembangunan Kota Pekanbaru tidak hanya berorientasi pada kemajuan infrastruktur dan pertumbuhan ekonomi, tetapi juga mengedepankan prinsip inklusivitas, kesetaraan, dan keadilan bagi seluruh lapisan masyarakat.\n\nPerhatian terhadap pemenuhan hak perempuan dan anak, kesetaraan kesempatan, serta kebutuhan berbagai kelompok masyarakat menjadi bagian penting dalam arah kebijakan pembangunan Kota Pekanbaru.\n\nPrestasi tersebut juga mencerminkan komitmen dan sinergi lintas perangkat daerah bersama berbagai pemangku kepentingan dalam menghadirkan kebijakan serta program pembangunan yang berkeadilan dan berkelanjutan.\n\nPenghargaan Parahita Ekapraya 2026 kategori Mentor ini sekaligus menambah deretan prestasi nasional yang diraih Kota Pekanbaru selama kepemimpinan Agung Nugroho dan Markarius Anwar.\n\nCapaian tersebut diharapkan menjadi motivasi bagi jajaran Pemko Pekanbaru untuk terus meningkatkan kualitas pelayanan publik, memperkuat kesetaraan gender, serta menghadirkan pembangunan yang manfaatnya dapat dirasakan seluruh masyarakat.\n\nMelalui komitmen dan kolaborasi berkelanjutan, Pemko Pekanbaru terus memperkuat langkah dalam mewujudkan visi Pekanbaru Berbudaya, Maju, dan Sejahtera.(*)",
-      "fetched_ok": true,
-      "sentiment_score": 0.0,
+      "content": "",
+      "fetched_ok": false,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Penghargaan ini menunjukkan komitmen Agung-Markarius dalam pembangunan inklusif, yang merupakan hal positif."
     },
     {
       "title": "Pelindo Kembali Raih Predikat Informatif dari Komisi Informasi Pusat",
@@ -249,11 +249,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
       "risk_score": 0,
       "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "reason": "AI: Pelindo kembali mendapatkan predikat Informatif, menunjukkan konsistensi dalam keterbukaan informasi publik."
     },
     {
       "title": "Bupati Satria Dukung Kejuaraan Muaythai KONI Cup Klungkung Open Berskala Nasional",
@@ -263,11 +263,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positif",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 1 positif, 0 negatif, 0 kata berisiko."
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Bupati mendukung kejuaraan, menunjukkan dukungan positif untuk atlet muaythai dan prestasi mereka."
     },
     {
       "title": "Pemkab Klungkung Siapkan Pemisahan BPKPD untuk Optimalkan Keuangan Daerah dan PAD Nusa Penida",
@@ -277,11 +277,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Pemkab Klungkung mematangkan pemisahan BPKPD untuk mengoptimalkan keuangan dan PAD, terutama dari Kepulauan Nusa Penida."
     },
     {
       "title": "Bupati Satria Dukung Festival UMKM Swadaya Klungkung untuk Sambut Tahun Baru 2027",
@@ -291,11 +291,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positif",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 1 positif, 0 negatif, 0 kata berisiko."
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Bupati mendukung rencana festival UMKM swadaya, menunjukkan dukungan positif terhadap ekonomi lokal dan potensi peningkatan pemasaran produk lokal."
     },
     {
       "title": "Bupati Satria Hadiri Upacara Bhumi Sudha di Pura Watu Klotok",
@@ -305,11 +305,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
       "risk_score": 0,
       "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "reason": "AI: Isi berita fokus pada acara resmi dan bupati mengajak krama, yang tampaknya positif."
     },
     {
       "title": "Bupati Satria Instruksikan Normalisasi Drainase Manual untuk Antisipasi Banjir Semarapura",
@@ -319,11 +319,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negatif",
-      "risk_score": 29,
-      "risk_label": "Sedang",
-      "reason": "Leksikon: 0 positif, 2 negatif, 2 kata berisiko."
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Instruksi dari Bupati untuk mencegah banjir melibatkan upaya praktis dan dapat diimplementasikan."
     },
     {
       "title": "Pelindo One Customer 2026, Perkuat Kemitraan Bisnis dan Integrasi Layanan Kepelabuhanan",
@@ -333,11 +333,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Pelindo One Customer 2026 menekankan integrasi layanan dan pertumbuhan bisnis, yang merupakan isu positif dalam konteks industri kapal laut dan perikanan, namun tingkat risiko tinggi dikarenakan potensi konflik atau persaingan antar pihak dalam pelaksanaan program."
     },
     {
       "title": "Padang Panjang Raih Penghargaan Kota Terinovatif IGA 2026",
@@ -345,13 +345,13 @@
       "summary": "Padang Panjang meraih penghargaan Kota Terinovatif IGA 2026 berkat inovasi SIRESA dan BERANTING DINI yang berdampak bagi warga kota.",
       "published": "",
       "media": "Tempo news",
-      "content": "INFO TEMPO – Kota Padang Panjang kembali menorehkan prestasi di tingkat nasional dengan meraih penghargaan Kota Terinovatif dalam ajang Innovative Government Award (IGA) 2026 yang diselenggarakan Kementerian Dalam Negeri Republik Indonesia.\n\nPenghargaan tersebut diterima langsung oleh Wali Kota Padang Panjang, Hendri Arnis, di Hotel Truntum Padang, Sumatera Barat, Jumat, 4 Desember 2026.\n\nDalam kesempatan tersebut, Wali Kota Hendri Arnis didampingi Kepala Bappeda Winarno, Inspektur Ferino Romiko, Kepala Dinas Kesehatan Sonya Themiarto, Kepala Dinas Komunikasi dan Informatika Harry Rizka Perdana, Kepala Dinas Perumahan, Kawasan Permukiman dan Lingkungan Hidup Delfianto, serta Kepala Bidang Penelitian dan Pengembangan Bappeda Herki Toni.\n\nHendri menyampaikan apresiasi dan terima kasih kepada masyarakat serta seluruh jajaran Pemerintah Kota Padang Panjang yang telah mendukung pengembangan berbagai inovasi daerah, khususnya di bidang kesehatan dan kebersihan lingkungan.\n\n“Alhamdulillah, Kota Padang Panjang mendapatkan penghargaan Kota Terinovatif dari Kemendagri. Terima kasih kepada seluruh masyarakat dan jajaran perangkat daerah yang telah memberikan dukungan. Teruslah bekerja dan melayani masyarakat serta berikan yang terbaik untuk Padang Panjang,” ujarnya.\n\nMenurutnya, penghargaan tersebut diharapkan menjadi motivasi bagi seluruh perangkat daerah untuk terus menghadirkan inovasi, meningkatkan kualitas pelayanan publik, dan memberikan manfaat nyata bagi masyarakat.\n\nDalam ajang IGA 2026, Pemerintah Kota Padang Panjang mengusulkan dua inovasi unggulan, yakni SIRESA dan BERANTING DINI. Kedua inovasi tersebut dikembangkan untuk menjawab persoalan pelayanan publik melalui pendekatan yang inovatif dan berorientasi pada kebutuhan masyarakat.\n\nInovasi pertama adalah SIRESA (Sistem Informasi Retribusi Pelayanan Kebersihan/Persampahan) yang dikembangkan Dinas Perumahan, Kawasan Permukiman dan Lingkungan Hidup (Perkim LH) bersama Dinas Komunikasi dan Informatika tanpa biaya pengembangan.\n\nSIRESA dirancang untuk memperbaiki sistem pendataan dan pemungutan retribusi kebersihan yang selama ini belum berjalan optimal.\n\nMelalui aplikasi tersebut, sebanyak 11.144 objek retribusi telah berhasil didata dengan melibatkan 113 petugas yang tersebar di 16 kelurahan.\n\nPenerapan SIRESA diharapkan mampu meningkatkan akurasi data, memperluas cakupan wajib retribusi, serta menciptakan sistem pemungutan yang lebih transparan dan akuntabel.\n\nSementara itu, inovasi kedua adalah BERANTING DINI (Enam Kegiatan Satu Tujuan), sebuah program percepatan penurunan angka stunting melalui enam kegiatan terpadu, yaitu ASI Pokemsus, Peta Ceria, Anting Donat Gulali, Timbang Vidi, Ayah Hebat, dan Ibu Melangsing.\n\nProgram tersebut melibatkan berbagai unsur, mulai dari puskesmas, pemerintah kelurahan, kader, PKK, sekolah, keluarga, hingga masyarakat.\n\nPendekatan kolaboratif ini dilakukan karena penanganan stunting tidak hanya berkaitan dengan kesehatan ibu dan anak, tetapi juga mencakup pemenuhan kebutuhan gizi serta penerapan pola asuh yang tepat dalam keluarga.\n\nDampak pelaksanaan program BERANTING DINI salah satunya terlihat di wilayah kerja Puskesmas Koto Katik.\n\nBerdasarkan data elektronik Pencatatan dan Pelaporan Gizi Berbasis Masyarakat (e-PPGBM), prevalensi stunting di wilayah tersebut mengalami penurunan dari 10,38 persen pada 2022 menjadi 2,77 persen pada Agustus 2026.\n\nCapaian tersebut menjadi salah satu indikator perkembangan upaya penanganan stunting melalui keterlibatan berbagai unsur masyarakat dan perangkat daerah.\n\nKeberhasilan meraih penghargaan Kota Terinovatif IGA 2026 sekaligus menjadi dorongan bagi Pemerintah Kota Padang Panjang untuk terus memperkuat budaya inovasi di lingkungan pemerintahan.\n\nMelalui pengembangan inovasi yang berkelanjutan, Pemko Padang Panjang berharap kualitas pelayanan publik semakin meningkat dan berbagai program pembangunan dapat memberikan manfaat yang lebih luas bagi masyarakat.(*)",
-      "fetched_ok": true,
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positif",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 2 positif, 0 negatif, 0 kata berisiko."
+      "content": "",
+      "fetched_ok": false,
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Padang Panjang mendapatkan penghargaan karena inovasi yang dilakukan, namun tingkat keberhasilan dan dampaknya belum sepenuhnya terukur dan diukur secara akurat."
     },
     {
       "title": "Pemkot Bogor dan Forkopimda Deklarasikan Komitmen Bersama Jaga Kondusivitas Kota",
@@ -361,11 +361,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positif",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 1 positif, 0 negatif, 0 kata berisiko."
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Deklarasi bersama untuk menjaga keamanan, kerukunan, dan persatuan di Kota Bogor dianggap netral dan tidak memiliki tingkat risiko yang tinggi atau rendah."
     },
     {
       "title": "Dedie-Jenal Dorong Kolaborasi Bapenda dan Aparatur Wilayah untuk Optimalkan PAD Kota Bogor 2027",
@@ -375,11 +375,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Isi berita fokus pada rencana strategis dan kebijakan yang diambil oleh pemerintah, tanpa menekankan pada aspek negatif atau positif yang jelas."
     },
     {
       "title": "Banda Aceh Pertahankan Peringkat Pertama Keterbukaan Informasi Publik",
@@ -389,11 +389,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Banda Aceh kembali menduduki posisi pertama dalam kriteria Keterbukaan Informasi Publik, menunjukkan konsistensi dalam implementasi dan peningkatan dalam hal ini. Tidak ada alasan yang jelas untuk menilai ini sebagai positif atau negatif. Sementara itu, tingkat 99,7 menunjukkan tingkat konsistensi yang tinggi, namun tidak ada peningkatan yang signifikan dalam hal ini. Oleh karena itu, tingkat riskan ini sedang karena tingkat konsistensi yang tinggi dan tingkat peningkatan yang tidak signifikan."
     },
     {
       "title": "Kota Malang Perkuat Aksi Proklim Berbasis Masyarakat",
@@ -403,11 +403,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Pemkot Malang melibatkan warga dalam program yang berbasis masyarakat, yang merupakan langkah positif dalam menghadapi perubahan iklim."
     },
     {
       "title": "Naik Motor Keliling Pekanbaru, SF Hariyanto dan Agung Gelar Rapat Lapangan Infrastruktur",
@@ -417,11 +417,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.333,
-      "sentiment_label": "Positif",
-      "risk_score": 14,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 2 positif, 1 negatif, 1 kata berisiko."
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Rencana pembangunan infrastruktur di Pekanbaru yang sedang dilakukan oleh SF Hariyanto dan Agung Nugroho mengandung potensi risiko karena dapat mengakibatkan kerusakan lingkungan dan gangguan keamanan."
     },
     {
       "title": "Surabaya Raih Dua Penghargaan TPID Jatim 2026,",
@@ -431,11 +431,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": -1.0,
-      "sentiment_label": "Negatif",
-      "risk_score": 8,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 1 negatif, 0 kata berisiko."
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: berita tentang sukses dalam pelaksanaan program, tidak memiliki aspek negatif yang jelas."
     },
     {
       "title": "Rio Dondokambey Pimpin GAMKI 2026-2029, Usung Semangat Melangkah Bersama dan Persaudaraan",
@@ -445,11 +445,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Isi berita fokus pada pilihan Rio Dondokambey sebagai Ketua Umum DPP GAMKI, tanpa menekankan pada aspek positif atau negatif yang lebih jelas."
     },
     {
       "title": "Sambut Nataru 2026/2027, Pelindo Siapkan 67 Terminal untuk Layani 2,2 Juta Penumpang",
@@ -459,11 +459,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Berita ini menekankan proyeksi penumpang yang signifikan dan fasilitas yang akan diperbarui, yang dapat dianggap positif oleh masyarakat."
     },
     {
       "title": "Grup Barito Pacific Perkuat Diversifikasi dan Integrasi Aset, Dorong Hilirisasi Nasional",
@@ -473,11 +473,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Grup Barito Pacific memperkuat diversifikasi dan integrasi aset strategis untuk meningkatkan kinerja keuangan dan mendukung hilirisasi industri nasional, yang merupakan isu penting dalam industri dan ekonomi nasional."
     },
     {
       "title": "Tim Environmental Freeport Temukan Spesies Kepiting Baru di Papua",
@@ -487,11 +487,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Berita ini menekankan penemuan spesies baru, yang merupakan kejutan dan menarik untuk peneliti dan penggemar ilmu pengetahuan, namun tidak menunjukkan tingkat kejutan yang tinggi atau tingkat risiko yang tinggi."
     },
     {
       "title": "Sultra Raih Tiga Penghargaan di Ajang Apresiasi Pemerintah Daerah Berprestasi 2026",
@@ -501,11 +501,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Isi berita fokus pada keberhasilan daerah dalam mendapatkan penghargaan, yang merupakan kabar positif dan tidak menimbulkan risiko."
     },
     {
       "title": "Bea Cukai Gelar Pemusnahan Barang Ilegal Senilai Rp3,46 Miliar di Sulawesi Utara",
@@ -515,11 +515,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Bea Cukai melindungi masyarakat dan penerimaan negara RI dengan menggelar pemusnahan barang ilegal senilai Rp3,46 miliar di Sulawesi Utara."
     },
     {
       "title": "Bea Cukai Belawan Amankan 50 Ribu Batang Rokok Ilegal di Terminal Bandar Deli",
@@ -529,11 +529,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Berita ini menekankan isu keamanan dan potensi kerugian negara, yang merupakan isu netral dan tidak memiliki tingkat risiko yang tinggi."
     },
     {
       "title": "Agung Nugroho Raih Penghargaan REI 2026",
@@ -541,13 +541,13 @@
       "summary": "Wali Kota Pekanbaru Agung Nugroho meraih penghargaan REI Award 2026 atas kebijakan percepatan perizinan dan pembebasan biaya bagi masyarakat berpenghasilan rendah untuk memiliki rumah subsidi.",
       "published": "",
       "media": "Tempo news",
-      "content": "INFO TEMPO – Wali Kota Pekanbaru Agung Nugroho meraih penghargaan Wira Bhakti Praja Utama dalam ajang REI Award 2026. Penghargaan dari Real Estat Indonesia (REI) tersebut diberikan atas komitmen Pemerintah Kota (Pemkot) Pekanbaru dalam mempermudah pembangunan dan kepemilikan rumah subsidi bagi masyarakat berpenghasilan rendah (MBR).\n\nBerbagai kebijakan yang diterapkan Pemkot Pekanbaru menjadi bentuk dukungan terhadap Program Tiga Juta Rumah yang dicanangkan pemerintah pusat untuk memperluas akses masyarakat terhadap hunian layak dan terjangkau.\n\nMelalui layanan SIP AMAN dan sistem perizinan satu pintu, Pemkot Pekanbaru berhasil memangkas waktu pengurusan Persetujuan Bangunan Gedung (PBG). Proses yang sebelumnya membutuhkan waktu berbulan-bulan, bahkan hingga dua tahun, kini dapat diselesaikan dalam hitungan hari hingga jam.\n\nSelain mempercepat proses perizinan, Pemkot Pekanbaru juga membebaskan biaya PBG dan Bea Perolehan Hak atas Tanah dan Bangunan (BPHTB) bagi masyarakat berpenghasilan rendah, serta memberikan keringanan pajak untuk rumah subsidi.\n\n“Penghargaan dari REI ini diberikan karena Pekanbaru tidak hanya mempercepat perizinan, tetapi juga mengurangi biaya yang selama ini menjadi beban masyarakat untuk memiliki rumah,” kata Agung.\n\nSejak Januari 2025 hingga 25 November 2026, Pemkot Pekanbaru telah menerbitkan 93 PBG yang mencakup pembangunan 4.183 unit rumah subsidi. Sementara itu, realisasi pembebasan BPHTB mencapai Rp13,2 miliar untuk lebih dari 3.100 unit rumah.\n\nSebagai bagian dari upaya memperluas akses hunian terjangkau, Pemkot Pekanbaru turut menyiapkan lahan seluas sekitar 15 hektare di kawasan Tenayan untuk mendukung pembangunan perumahan bagi masyarakat.\n\nAgung menegaskan bahwa keberhasilan Program Tiga Juta Rumah membutuhkan sinergi antara pemerintah pusat, pemerintah daerah, pengembang, dan berbagai pemangku kepentingan di sektor perumahan.\n\n“Program Tiga Juta Rumah membutuhkan dukungan nyata dari pemerintah daerah. Kami ingin semakin banyak masyarakat Pekanbaru memiliki rumah yang layak dan terjangkau. Penghargaan ini menjadi penyemangat bagi kami untuk terus memberikan kemudahan,” ujar Agung.\n\nIa menyampaikan bahwa penghargaan tersebut bukan semata-mata untuk dirinya, melainkan juga untuk seluruh jajaran Pemkot Pekanbaru, REI, para pengembang, serta berbagai pihak yang berkontribusi dalam membantu masyarakat memperoleh hunian.\n\nMelalui percepatan perizinan, pembebasan biaya, dan penyediaan lahan, Pemkot Pekanbaru berupaya memperluas kesempatan masyarakat berpenghasilan rendah untuk memiliki rumah sekaligus mendukung pencapaian Program Tiga Juta Rumah secara nasional.(*)",
-      "fetched_ok": true,
-      "sentiment_score": 1.0,
-      "sentiment_label": "Positif",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 1 positif, 0 negatif, 0 kata berisiko."
+      "content": "",
+      "fetched_ok": false,
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Penghargaan REI Award 2026 adalah prestasi resmi yang dilakukan oleh Agung Nugroho dalam bidang pembangunan infrastruktur dan perizinan, yang merupakan isu positif dalam konteks ini."
     },
     {
       "title": "Pemkot Bandung Targetkan Pendapatan Daerah Rp7,46 Triliun pada 2027",
@@ -557,11 +557,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Pemkot Bandung menargetkan pendapatan daerah yang besar, yang dapat menarik perhatian publik dan mungkin menghasilkan perdebatan, tetapi tidak ada alasan yang jelas untuk mengekspresikan sentimen negatif atau positif."
     },
     {
       "title": "Pemprov Jateng Luncurkan 426 Agenda Wisata 2027, Dorong Pertumbuhan Ekonomi Daerah",
@@ -571,11 +571,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Pemerintah meluncurkan agenda wisata untuk meningkatkan pariwisata dan pertumbuhan ekonomi daerah, yang merupakan kebijakan positif yang dapat diterima oleh masyarakat."
     },
     {
       "title": "PMLI Raih Sertifikat Pelatihan Pandu Laut Dalam dari Kemenhub",
@@ -585,11 +585,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: PMLI menerima sertifikat penting dalam bidang maritim, menunjukkan keberhasilan dalam pelatihan dan peningkatan kualitas SDM maritim."
     },
     {
       "title": "DLH Kota Malang Perkuat Pengawasan Sungai dan Air Limbah Domestik",
@@ -599,11 +599,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Berita mengandung informasi positif tentang upaya pengawasan lingkungan yang dilakukan oleh DLH Kota Malang, namun tingkat risiko tinggi karena informasi tentang pencemaran lingkungan yang mungkin terjadi."
     },
     {
       "title": "Dorong Kesetaraan Gender dalam Pembangunan, Pemkot Bandung Ajukan Raperda Baru ke DPRD",
@@ -613,11 +613,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Pemkot Bandung mengajukan Raperda untuk mengatasi kesenjangan gender dalam pembangunan, yang merupakan isu penting dalam masyarakat."
     },
     {
       "title": "Sambut 500 Tahun Jakarta, Bank Jakarta Ajak 50.000 Pelari Jadi Bagian dari Sejarah",
@@ -627,11 +627,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Isi berita fokus pada acara olahraga yang menggambarkan keberhasilan dan pertumbuhan, yang sering dianggap positif oleh masyarakat."
     },
     {
       "title": "DPRD Kota Bandung Dorong Optimalisasi Barang Milik Daerah untuk Tingkatkan PAD",
@@ -641,11 +641,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: DPRD Kota Bandung menekankan pentingnya optimalisasi barang milik daerah untuk meningkatkan PAD, yang merupakan isu yang serius dan mempengaruhi keuangan daerah."
     },
     {
       "title": "Ketua DPRD Kota Bandung Dorong Pemkot Tanggap Atasi Keluhan Warga",
@@ -655,11 +655,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Ketua DPRD Kota Bandung meminta tindakan cepat atas keluhan warga, yang merupakan tindakan netral dan tidak berdampak langsung positif atau negatif."
     },
     {
       "title": "Paripurna HJKB ke-216, Wali Kota Bandung Bakal Gunakan Bandros Menuju Gedung DPRD",
@@ -669,11 +669,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Wali Kota Bandung menggunakan moda transportasi yang unik untuk mengikuti sidang paripurna, menunjukkan kecintaannya terhadap paripurna dan kepedulian terhadap kesehatan publik."
     },
     {
       "title": "KKP Dorong Ekosistem Laut Jadi Bagian Utama Solusi Perubahan Iklim Global di COP31",
@@ -683,11 +683,11 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Isi berita fokus pada upaya KKP untuk meningkatkan peran ekosistem laut dalam agenda iklim global, yang tampak positif namun berpotensi menghadapi tantangan dalam implementasi dan dukungan internasional."
     },
     {
       "title": "Gubernur Ahmad Luthfi Ikuti Borobudur Marathon 2026",
@@ -697,12 +697,12 @@
       "media": "Tempo news",
       "content": "",
       "fetched_ok": false,
-      "sentiment_score": 0.0,
+      "sentiment_score": 0.5,
       "sentiment_label": "Netral",
-      "risk_score": 0,
-      "risk_label": "Rendah",
-      "reason": "Leksikon: 0 positif, 0 negatif, 0 kata berisiko."
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Gubernur Ahmad Luthfi ikut dalam acara olahraga yang juga memiliki potensi untuk memperkuat kebersamaan masyarakat dan mempromosikan ekonomi di daerah tersebut."
     }
   ],
-  "ok_count": 4
+  "ok_count": 0
 }
