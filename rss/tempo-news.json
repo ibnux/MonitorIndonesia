@@ -4,6 +4,20 @@
   "ok": true,
   "items": [
     {
+      "title": "Prajogo Pangestu Rampungkan Pembelian Saham PT Chandra Asri Pacific Tbk",
+      "link": "https://nasional.tempo.co/read/2126653/prajogo-pangestu-rampungkan-pembelian-saham-pt-chandra-asri-pacific-tbk",
+      "summary": "Prajogo Pangestu merampungkan pembelian 12,97 miliar saham Chandra Asri senilai US$900 juta dari anak usaha Thai Oil.",
+      "published": "",
+      "media": "Tempo news",
+      "content": "",
+      "fetched_ok": false,
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Pembelian saham ini merupakan transaksi besar yang dilakukan oleh Presiden Joko Widodo, yang dianggap memiliki dampak besar terhadap perusahaan Chandra Asri dan ekonomi Indonesia."
+    },
+    {
       "title": "Survei LSI: 76 Persen Warga Puas dengan Kinerja Pemkot Cilegon di Bawah Kepemimpinan Robinsar",
       "link": "https://nasional.tempo.co/read/2126410/survei-lsi-76-persen-warga-puas-dengan-kinerja-pemkot-cilegon-di-bawah-kepemimpinan-robinsar",
       "summary": "Hasil survei LSI menunjukkan 76 persen warga puas terhadap pembangunan Kota Cilegon, sementara masyarakat berharap pemerintah memprioritaskan lapangan kerja, pendidikan, dan infrastruktur.",
@@ -688,20 +702,6 @@
       "risk_score": 85,
       "risk_label": "Tinggi",
       "reason": "AI: Isi berita fokus pada upaya KKP untuk meningkatkan peran ekosistem laut dalam agenda iklim global, yang tampak positif namun berpotensi menghadapi tantangan dalam implementasi dan dukungan internasional."
-    },
-    {
-      "title": "Gubernur Ahmad Luthfi Ikuti Borobudur Marathon 2026",
-      "link": "https://nasional.tempo.co/read/2123676/gubernur-ahmad-luthfi-ikuti-borobudur-marathon-2026",
-      "summary": "Gubernur Jawa Tengah Ahmad Luthfi membaur bersama 12.500 pelari dalam Bank Jateng Borobudur Marathon 2026 yang tidak hanya menjadi ajang olahraga, tetapi juga memperkuat kebersamaan masyarakat dan mendorong perekonomian Magelang.",
-      "published": "",
-      "media": "Tempo news",
-      "content": "",
-      "fetched_ok": false,
-      "sentiment_score": 0.5,
-      "sentiment_label": "Netral",
-      "risk_score": 50,
-      "risk_label": "Sedang",
-      "reason": "AI: Gubernur Ahmad Luthfi ikut dalam acara olahraga yang juga memiliki potensi untuk memperkuat kebersamaan masyarakat dan mempromosikan ekonomi di daerah tersebut."
     }
   ],
   "ok_count": 0
