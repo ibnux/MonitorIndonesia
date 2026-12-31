@@ -4,6 +4,34 @@
   "ok": true,
   "items": [
     {
+      "title": "Elnusa Petrofin Realisasikan 1.019 Program CSR",
+      "link": "https://nasional.tempo.co/read/2126673/elnusa-petrofin-realisasikan-1-019-program-csr",
+      "summary": "Elnusa Petrofin merealisasikan 1.019 kegiatan CSR sepanjang 2026 melalui program sosial, pendidikan, kesehatan, dan lingkungan.",
+      "published": "",
+      "media": "Tempo news",
+      "content": "",
+      "fetched_ok": false,
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: Isi berita mengandung informasi positif tentang realisasi CSR oleh perusahaan, namun tidak mencakup aspek yang mendalam atau mendukung untuk menilai tingkat positivitas atau negativitas berita secara keseluruhan."
+    },
+    {
+      "title": "Bea Cukai Malang Amankan 5.276 Batang Rokok Ilegal",
+      "link": "https://nasional.tempo.co/read/2126672/bea-cukai-malang-amankan-5-276-batang-rokok-ilegal",
+      "summary": "Bea Cukai Malang bersama Pemkab Malang mengamankan 5.276 batang rokok ilegal dari sejumlah toko di Kecamatan Pakis dan Tumpang.",
+      "published": "",
+      "media": "Tempo news",
+      "content": "",
+      "fetched_ok": false,
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 50,
+      "risk_label": "Sedang",
+      "reason": "AI: berita mengandung informasi positif tentang amanah keamanan dan keberhasilan dalam mengamankan barang ilegal, namun tidak mencapai tingkat tinggi atau rendah."
+    },
+    {
       "title": "Prajogo Pangestu Rampungkan Pembelian Saham PT Chandra Asri Pacific Tbk",
       "link": "https://nasional.tempo.co/read/2126653/prajogo-pangestu-rampungkan-pembelian-saham-pt-chandra-asri-pacific-tbk",
       "summary": "Prajogo Pangestu merampungkan pembelian 12,97 miliar saham Chandra Asri senilai US$900 juta dari anak usaha Thai Oil.",
@@ -674,34 +702,6 @@
       "risk_score": 50,
       "risk_label": "Sedang",
       "reason": "AI: Ketua DPRD Kota Bandung meminta tindakan cepat atas keluhan warga, yang merupakan tindakan netral dan tidak berdampak langsung positif atau negatif."
-    },
-    {
-      "title": "Paripurna HJKB ke-216, Wali Kota Bandung Bakal Gunakan Bandros Menuju Gedung DPRD",
-      "link": "https://nasional.tempo.co/read/2124476/paripurna-hjkb-ke-216-wali-kota-bandung-bakal-gunakan-bandros-menuju-gedung-dprd",
-      "summary": "Wali Kota Bandung Muhammad Farhan dijadwalkan menaiki Bandros menuju Gedung DPRD untuk mengikuti sidang paripurna peringatan HJKB ke-216.",
-      "published": "",
-      "media": "Tempo news",
-      "content": "",
-      "fetched_ok": false,
-      "sentiment_score": 0.5,
-      "sentiment_label": "Netral",
-      "risk_score": 50,
-      "risk_label": "Sedang",
-      "reason": "AI: Wali Kota Bandung menggunakan moda transportasi yang unik untuk mengikuti sidang paripurna, menunjukkan kecintaannya terhadap paripurna dan kepedulian terhadap kesehatan publik."
-    },
-    {
-      "title": "KKP Dorong Ekosistem Laut Jadi Bagian Utama Solusi Perubahan Iklim Global di COP31",
-      "link": "https://nasional.tempo.co/read/2123685/kkp-dorong-ekosistem-laut-jadi-bagian-utama-solusi-perubahan-iklim-global-di-cop31",
-      "summary": "Indonesia melalui Kementerian Kelautan dan Perikanan mendorong penguatan peran ekosistem laut dalam agenda iklim global melalui perlindungan mangrove, padang lamun, dan terumbu karang serta peningkatan dukungan pendanaan internasional.",
-      "published": "",
-      "media": "Tempo news",
-      "content": "",
-      "fetched_ok": false,
-      "sentiment_score": 0.5,
-      "sentiment_label": "Netral",
-      "risk_score": 85,
-      "risk_label": "Tinggi",
-      "reason": "AI: Isi berita fokus pada upaya KKP untuk meningkatkan peran ekosistem laut dalam agenda iklim global, yang tampak positif namun berpotensi menghadapi tantangan dalam implementasi dan dukungan internasional."
     }
   ],
   "ok_count": 0

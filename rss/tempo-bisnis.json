@@ -4,6 +4,20 @@
   "ok": true,
   "items": [
     {
+      "title": "Kenali Layanan Prioritas dan Peran Relationship Manager bagi Investor",
+      "link": "https://bisnis.tempo.co/read/2126681/kenali-layanan-prioritas-dan-peran-relationship-manager-bagi-investor",
+      "summary": "Investor dapat memanfaatkan layanan prioritas dan relationship manager untuk membantu mengelola portofolio serta kebutuhan investasi.",
+      "published": "",
+      "media": "Tempo Bisnis",
+      "content": "",
+      "fetched_ok": false,
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 75,
+      "risk_label": "Tinggi",
+      "reason": "AI: Isi berita fokus pada manfaat dari layanan prioritas dan relationship manager, yang tampak positif namun tidak mencakup alasan yang mendukung ini."
+    },
+    {
       "title": "bank bjb Perpanjang Kemitraan dengan TNI AL, Perkuat Layanan Perbankan bagi Prajurit",
       "link": "https://bisnis.tempo.co/read/2126660/bank-bjb-perpanjang-kemitraan-dengan-tni-al-perkuat-layanan-perbankan-bagi-prajurit",
       "summary": "bank bjb memperpanjang kerja sama dengan TNI AL untuk memperluas akses pembiayaan dan layanan perbankan bagi prajurit serta keluarga.",
@@ -688,20 +702,6 @@
       "risk_score": 85,
       "risk_label": "Tinggi",
       "reason": "AI: PLN meneken PJBL ke PSEL Legok Nangka, yang merupakan perusahaan milik negara yang beroperasi di wilayah yang sama dengan PLN, mengindikasikan potensi konflik kepentingan."
-    },
-    {
-      "title": "Pembangunan Pipa Gas Dumai-Sei Mangkei Capai 32 Persen",
-      "link": "https://bisnis.tempo.co/read/2116275/pembangunan-pipa-gas-dumai-sei-mangkei-capai-32-persen",
-      "summary": "Pipa gas Dumai-Sei Mangkei (Dusem) akan membentang sepanjang 535 kilometer dan ditargetkan rampung pada awal 2028.",
-      "published": "",
-      "media": "Tempo Bisnis",
-      "content": "",
-      "fetched_ok": false,
-      "sentiment_score": 0.5,
-      "sentiment_label": "Netral",
-      "risk_score": 85,
-      "risk_label": "Tinggi",
-      "reason": "AI: Pembangunan Pipa Gas Dumai-Sei Mangkei yang sedang berlangsung memiliki potensi risiko yang tinggi karena memerlukan investasi besar dan waktu yang lama."
     }
   ],
   "ok_count": 0
