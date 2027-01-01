@@ -4,6 +4,34 @@
   "ok": true,
   "items": [
     {
+      "title": "Ditjen AHU Selesaikan 99,78 Persen Permohonan Layanan Sepanjang 2026",
+      "link": "https://nasional.tempo.co/read/2126710/ditjen-ahu-selesaikan-9978-persen-permohonan-layanan-sepanjang-2026",
+      "summary": "Ditjen AHU menuntaskan 18,31 juta permohonan layanan sepanjang 2026 dengan realisasi PNBP mencapai Rp1,44 triliun.",
+      "published": "",
+      "media": "Tempo news",
+      "content": "",
+      "fetched_ok": false,
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Ditjen AHU menyelesaikan 99,78 persen permohonan layanan sepanjang 2026 dengan realisasi PNBP mencapai Rp1,44 triliun, menunjukkan kinerja yang baik dan efisien dalam mengelola permohonan."
+    },
+    {
+      "title": "PAD Pekanbaru 2026 Tembus Rp1,285 Triliun",
+      "link": "https://nasional.tempo.co/read/2126709/pad-pekanbaru-2026-tembus-rp1285-triliun",
+      "summary": "PAD Pekanbaru mencapai Rp1,285 triliun sepanjang 2026, meningkat Rp112 miliar di tengah kebijakan keringanan pajak bagi masyarakat.",
+      "published": "",
+      "media": "Tempo news",
+      "content": "",
+      "fetched_ok": false,
+      "sentiment_score": 0.5,
+      "sentiment_label": "Netral",
+      "risk_score": 85,
+      "risk_label": "Tinggi",
+      "reason": "AI: Isi berita menunjukkan peningkatan dalam jumlah pajak yang diterima oleh PAD Pekanbaru, yang dianggap positif oleh analis karena menunjukkan efektivitas kebijakan keringanan pajak."
+    },
+    {
       "title": "Elnusa Petrofin Realisasikan 1.019 Program CSR",
       "link": "https://nasional.tempo.co/read/2126673/elnusa-petrofin-realisasikan-1-019-program-csr",
       "summary": "Elnusa Petrofin merealisasikan 1.019 kegiatan CSR sepanjang 2026 melalui program sosial, pendidikan, kesehatan, dan lingkungan.",
@@ -674,34 +702,6 @@
       "risk_score": 85,
       "risk_label": "Tinggi",
       "reason": "AI: Isi berita fokus pada acara olahraga yang menggambarkan keberhasilan dan pertumbuhan, yang sering dianggap positif oleh masyarakat."
-    },
-    {
-      "title": "DPRD Kota Bandung Dorong Optimalisasi Barang Milik Daerah untuk Tingkatkan PAD",
-      "link": "https://nasional.tempo.co/read/2124480/dprd-kota-bandung-dorong-optimalisasi-barang-milik-daerah-untuk-tingkatkan-pad",
-      "summary": "DPRD Kota Bandung mendorong pembenahan tata kelola aset daerah untuk mengatasi tunggakan sewa dan mengoptimalkan potensi PAD Bandung.",
-      "published": "",
-      "media": "Tempo news",
-      "content": "",
-      "fetched_ok": false,
-      "sentiment_score": 0.5,
-      "sentiment_label": "Netral",
-      "risk_score": 85,
-      "risk_label": "Tinggi",
-      "reason": "AI: DPRD Kota Bandung menekankan pentingnya optimalisasi barang milik daerah untuk meningkatkan PAD, yang merupakan isu yang serius dan mempengaruhi keuangan daerah."
-    },
-    {
-      "title": "Ketua DPRD Kota Bandung Dorong Pemkot Tanggap Atasi Keluhan Warga",
-      "link": "https://nasional.tempo.co/read/2124479/ketua-dprd-kota-bandung-dorong-pemkot-tanggap-atasi-keluhan-warga",
-      "summary": "Ketua DPRD Kota Bandung Asep Mulyadi meminta Pemkot segera menindaklanjuti keluhan warga tanpa menunggu persoalan viral di media sosial.",
-      "published": "",
-      "media": "Tempo news",
-      "content": "",
-      "fetched_ok": false,
-      "sentiment_score": 0.5,
-      "sentiment_label": "Netral",
-      "risk_score": 50,
-      "risk_label": "Sedang",
-      "reason": "AI: Ketua DPRD Kota Bandung meminta tindakan cepat atas keluhan warga, yang merupakan tindakan netral dan tidak berdampak langsung positif atau negatif."
     }
   ],
   "ok_count": 0
